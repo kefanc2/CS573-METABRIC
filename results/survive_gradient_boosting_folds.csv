@@ -1,0 +1,6 @@
+endpoint,model,fold,n_test,c_index
+OS,gradient_boosting,1,380,0.6844755637589278
+OS,gradient_boosting,2,380,0.6887896085036003
+OS,gradient_boosting,3,379,0.6644279805645906
+OS,gradient_boosting,4,379,0.6914339516807564
+OS,gradient_boosting,5,379,0.6547040029304626

@@ -1,0 +1,71 @@
+Model comparison (5-fold stratified cross-validation)
+
+PAM50 (6 classes, NC dropped). Macro-F1 / balanced accuracy:
+  majority                         0.088 ± 0.000  /  0.167 ± 0.000
+  clinical logistic regression     0.483 ± 0.023  /  0.497 ± 0.030
+  mRNA logistic regression         0.711 ± 0.021  /  0.714 ± 0.023
+  mRNA histogram gradient boosting 0.745 ± 0.018  /  0.731 ± 0.016
+  mRNA random forest               0.741 ± 0.023  /  0.726 ± 0.021
+  mRNA + mutation logistic reg.    0.708 ± 0.014  /  0.705 ± 0.017
+
+3-gene classifier, macro-F1:
+  majority 0.133 ± 0.000   clinical LR 0.750 ± 0.029   mRNA LR 0.866 ± 0.031
+
+IntClust (11 classes), macro-F1:
+  majority 0.024 ± 0.000   clinical LR 0.295 ± 0.020   mRNA LR 0.652 ± 0.025
+
+Overall survival, concordance:
+  age only                         0.588 ± 0.008
+  NPI only                         0.633 ± 0.016
+  log positive nodes only          0.606 ± 0.007
+  Cox, clinical                    0.669 ± 0.012
+  Cox, clinical + PAM50 + TP53/PIK3CA   0.676 ± 0.012
+  Cox, above + 15 mRNA PCs         0.676 ± 0.012
+  gradient boosting survival       0.677 ± 0.016
+  random survival forest           0.688 ± 0.020
+
+Disease-specific survival, Cox clinical + PAM50 + TP53/PIK3CA:
+  0.715 ± 0.018
+
+What to use
+1. PAM50: histogram gradient boosting on the 489 mRNA z-scores. It is the
+   strongest model fit here (macro-F1 0.745 ± 0.018),
+   ahead of L2 logistic regression (0.711 ± 0.021) and a random
+   forest (0.741 ± 0.023). The gap over logistic regression
+   is real and small, so logistic regression is the one to show when you need
+   coefficients. The clinical logistic regression (0.483 ± 0.023)
+   is the pathology baseline: ER, PR, HER2, and grade already carry a lot of the
+   label. Mutation indicators do not improve on mRNA alone
+   (0.708 ± 0.014).
+   The linear model’s weak class is Normal-like (recall about 0.51); most of
+   those errors are called LumA. LumA and LumB are the other main mix-up.
+2. 3-gene subtype: mRNA logistic regression (macro-F1 0.866 ± 0.031)
+   beats clinical logistic regression (0.750 ± 0.029). The
+   label is ER, HER2, and a proliferation split. Receptor status gets the model
+   most of the way there; expression still helps because grade is only a rough
+   stand-in for proliferation.
+3. IntClust: mRNA logistic regression (macro-F1 0.652 ± 0.025
+   on 11 classes) is the model this table can support. Clinical features are
+   much weaker (0.295 ± 0.020). These clusters were defined
+   from copy number, and this CSV has no CNA matrix, so the mRNA model is
+   recovering expression correlates of the clusters.
+4. Survival: report ridge Cox regression with age, grade, log tumor size, log
+   positive nodes, stage plus a missingness flag, ER, PR, HER2, PAM50, and
+   TP53/PIK3CA mutation indicators. Overall-survival concordance is
+   0.676 ± 0.012, against 0.633 ± 0.016
+   for NPI alone and 0.588 ± 0.008 for age alone. Clinical Cox without
+   subtype is already 0.669 ± 0.012. Fifteen mRNA principal
+   components do not move concordance once PAM50 is included
+   (0.676 ± 0.012). Gradient boosting survival is
+   tied with Cox (0.677 ± 0.016). A random survival
+   forest is a little higher (0.688 ± 0.020); that
+   gain is small next to the fold-to-fold spread, so keep Cox as the model with
+   hazard ratios and treat the forest as a check.
+5. Score disease-specific survival on its own. The same Cox specification
+   reaches 0.715 ± 0.018 when the event is death
+   from breast cancer. Of 1,103 deaths, 622 are from the disease and 480 are
+   other causes, so overall survival also tracks age.
+
+Do not feed treatment, cohort, the other subtype labels, or the survival
+columns into a subtype classifier. Do not put NPI in a Cox model that already
+contains size, grade, and nodes.

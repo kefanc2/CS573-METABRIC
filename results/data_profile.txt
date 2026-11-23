@@ -1,0 +1,16 @@
+patients: 1904
+columns: 693 = 31 clinical + 489 mRNA + 173 mutation
+mRNA missing cells: 0
+mRNA per-gene mean range: -2.679e-06 to 2.258e-06
+mRNA per-gene sd median: 1.000
+PAM50 counts: {'LumA': 679, 'LumB': 461, 'Her2': 220, 'claudin-low': 199, 'Basal': 199, 'Normal': 140, 'NC': 6}
+3-gene missing: 10.7%
+tumor_stage missing: 26.3%
+alive (overall_survival=1): 801
+dead (overall_survival=0): 1103
+died of disease: 622
+died of other causes: 480
+median follow-up months: 115.6
+top mutated panel genes: pik3ca 41.8%, tp53 34.6%, muc16 17.1%, ahnak2 16.3%, kmt2c 12.3%, syne1 12.2%, gata3 12.1%, map3k1 10.4%
+no copy-number matrix is in this file; IntClust was originally defined from copy number
+expression was z-scored on the full cohort before release, so later cross-validation is slightly optimistic

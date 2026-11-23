@@ -1,0 +1,6 @@
+endpoint,model,fold,n_test,c_index
+OS,random_forest,1,380,0.683693122542332
+OS,random_forest,2,380,0.7071744085197362
+OS,random_forest,3,379,0.6735132313375899
+OS,random_forest,4,379,0.7096237830041268
+OS,random_forest,5,379,0.6650216732127231

@@ -1,0 +1,6 @@
+endpoint,model,fold,n_test,c_index
+OS,cox_clinical,1,380,0.6622662707647862
+OS,cox_clinical,2,380,0.6714132999858812
+OS,cox_clinical,3,379,0.6651005902903264
+OS,cox_clinical,4,379,0.6878681036900517
+OS,cox_clinical,5,379,0.6573597346303344

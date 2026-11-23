@@ -1,0 +1,6 @@
+endpoint,model,fold,n_test,c_index
+OS,cox_mutation_class,1,380,0.6718361287216115
+OS,cox_mutation_class,2,380,0.6856330301135561
+OS,cox_mutation_class,3,379,0.6743966590370638
+OS,cox_mutation_class,4,379,0.6768900997636124
+OS,cox_mutation_class,5,379,0.6664360284092066

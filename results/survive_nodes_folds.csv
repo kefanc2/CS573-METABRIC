@@ -1,0 +1,6 @@
+endpoint,model,fold,n_test,c_index
+OS,positive_nodes,1,380,0.6011054490008828
+OS,positive_nodes,2,380,0.6157243994433127
+OS,positive_nodes,3,379,0.605228285748705
+OS,positive_nodes,4,379,0.6079169838535198
+OS,positive_nodes,5,379,0.5985673294124829
