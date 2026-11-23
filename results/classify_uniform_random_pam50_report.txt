@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+        LumA      0.364     0.147     0.210       679
+        LumB      0.219     0.187     0.201       461
+        Her2      0.093     0.118     0.104       220
+       Basal      0.111     0.201     0.143       199
+ claudin-low      0.086     0.136     0.105       199
+      Normal      0.084     0.164     0.111       140
+
+    accuracy                          0.159      1898
+   macro avg      0.159     0.159     0.146      1898
+weighted avg      0.221     0.159     0.170      1898

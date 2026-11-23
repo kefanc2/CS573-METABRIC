@@ -65,11 +65,20 @@ RESULTS = ROOT / "results"
 FIGURES = ROOT / "figures"
 
 # Label name used by the classification scripts -> (column, kept classes, printed name).
+# CLASSIFICATION_TARGETS = {
+#     "pam50": (PAM50_COL, PAM50_MODELED, "PAM50"),
+#     "3-gene": (THREE_GENE_COL, THREE_GENE_ORDER, "3-gene"),
+#     "intclust": (INTCLUST_COL, INTCLUST_ORDER, "IntClust"),
+# }
+
+DETAILED_TARGET = "cancer_type_detailed"
 CLASSIFICATION_TARGETS = {
+    DETAILED_TARGET: (DETAILED_TARGET, None, DETAILED_TARGET),
     "pam50": (PAM50_COL, PAM50_MODELED, "PAM50"),
     "3-gene": (THREE_GENE_COL, THREE_GENE_ORDER, "3-gene"),
     "intclust": (INTCLUST_COL, INTCLUST_ORDER, "IntClust"),
 }
+
 
 
 class ClassificationData:
@@ -146,6 +155,31 @@ def load_classification(target: str = "pam50") -> ClassificationData:
         rna=data[rna_columns].astype(np.float32).reset_index(drop=True),
         mutations=mutation_indicators(data, mutation_columns).reset_index(drop=True),
     )
+
+CLASSIFICATION_FEATURE_SETS = ("clinical", "clinical_rna", "clinical_rna_mutations")
+
+
+def prepare_classification_features(data, feature_set):
+    """Build a feature table and an unfitted preprocessor for one feature set."""
+    blocks = [data.clinical]
+    if feature_set not in CLASSIFICATION_FEATURE_SETS:
+        raise ValueError(f"Choose a feature set from {CLASSIFICATION_FEATURE_SETS}")
+    if feature_set in {"clinical_rna", "clinical_rna_mutations"}:
+        blocks.append(data.rna)
+    if feature_set == "clinical_rna_mutations":
+        blocks.append(data.mutations.add_prefix("mut_"))
+    features = pd.concat(blocks, axis=1)
+    numeric = list(features.select_dtypes(include="number").columns)
+    categorical = list(features.columns.difference(numeric, sort=False))
+    preprocess = ColumnTransformer([
+        ("numeric", Pipeline([
+            ("impute", SimpleImputer(strategy="median")),
+            ("scale", StandardScaler()),
+        ]), numeric),
+        ("categorical", OneHotEncoder(handle_unknown="ignore", sparse_output=False),
+         categorical),
+    ])
+    return features, preprocess
 
 
 def load_survival(endpoint: str = "os") -> SurvivalData:
