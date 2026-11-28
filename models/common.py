@@ -15,6 +15,7 @@ Run a script rather than this file, for example:
 """
 
 from __future__ import annotations
+from itertools import combinations
 
 import sys
 from pathlib import Path
@@ -131,13 +132,8 @@ def filter_rare_gene_classes(features: pd.DataFrame, min_gene_carriers: int):
     dropped = [name for name in gene_columns if name not in kept]
     return features.loc[:, count_columns + kept].copy(), dropped
 
-
 def load_classification(target: str = "pam50") -> ClassificationData:
-    """Patients with a known label, plus clinical, mRNA, and mutation features.
-
-    ``target`` is ``pam50``, ``3-gene``, or ``intclust``. Rows with a missing
-    or excluded label are dropped. For PAM50 the excluded label is NC (6 patients).
-    """
+    """Load labels and aligned clinical, RNA, and mutation features."""
     if target not in CLASSIFICATION_TARGETS:
         known = ", ".join(CLASSIFICATION_TARGETS)
         raise ValueError(f"target must be one of: {known}")
@@ -145,39 +141,98 @@ def load_classification(target: str = "pam50") -> ClassificationData:
     column, classes, task = CLASSIFICATION_TARGETS[target]
     df = load()
     _, rna_columns, mutation_columns = column_groups(df)
+
+    # For targets without a fixed class list, keep labels with at least two rows.
+    if classes is None:
+        counts = df[column].value_counts()
+        classes = sorted(counts[counts >= 2].index)
+
     data = df.loc[df[column].isin(classes)].reset_index(drop=True)
+    clinical = clinical_features(data).reset_index(drop=True)
+
+    if target == "cancer_type_detailed":
+        # Histology is derived from the target. Mutation count is molecular data.
+        clinical = clinical.drop(columns=["histology", "mutation_count"])
+
     return ClassificationData(
         patient_id=data["patient_id"].reset_index(drop=True),
         y=data[column].astype(str).reset_index(drop=True),
         classes=list(classes),
         task=task,
-        clinical=clinical_features(data).reset_index(drop=True),
+        clinical=clinical,
         rna=data[rna_columns].astype(np.float32).reset_index(drop=True),
         mutations=mutation_indicators(data, mutation_columns).reset_index(drop=True),
     )
 
-CLASSIFICATION_FEATURE_SETS = ("clinical", "clinical_rna", "clinical_rna_mutations")
+CLASSIFICATION_FEATURE_BLOCKS = (
+    "clinical",
+    "rna",
+    "mutations",
+    "mutation_class",
+)
+
+_CLASSIFICATION_COMBINATIONS = {
+    "_".join(blocks): blocks
+    for size in range(1, len(CLASSIFICATION_FEATURE_BLOCKS) + 1)
+    for blocks in combinations(CLASSIFICATION_FEATURE_BLOCKS, size)
+}
+
+CLASSIFICATION_FEATURE_SETS = tuple(_CLASSIFICATION_COMBINATIONS)
+
+MUTATION_CLASS_GENES = ("tp53", "pik3ca", "gata3", "map3k1", "cdh1")
+CLASSIFICATION_MUTATION_CLASSES = (
+    "missense",
+    "nonsense",
+    "frameshift",
+    "splice",
+    "deletion",
+    "insertion",
+    "silent",
+)
+MIN_GENE_CARRIERS = 10
 
 
-def prepare_classification_features(data, feature_set):
-    """Build a feature table and an unfitted preprocessor for one feature set."""
-    blocks = [data.clinical]
-    if feature_set not in CLASSIFICATION_FEATURE_SETS:
-        raise ValueError(f"Choose a feature set from {CLASSIFICATION_FEATURE_SETS}")
-    if feature_set in {"clinical_rna", "clinical_rna_mutations"}:
-        blocks.append(data.rna)
-    if feature_set == "clinical_rna_mutations":
-        blocks.append(data.mutations.add_prefix("mut_"))
-    features = pd.concat(blocks, axis=1)
+def prepare_classification_features(data, feature_set, *, scale=True):
+    """Return the selected feature table and an unfitted preprocessor."""
+    if feature_set not in _CLASSIFICATION_COMBINATIONS:
+        raise ValueError(
+            f"Unknown feature set {feature_set!r}. "
+            f"Choose from {CLASSIFICATION_FEATURE_SETS}."
+        )
+
+    selected_blocks = _CLASSIFICATION_COMBINATIONS[feature_set]
+    tables = {
+        "clinical": data.clinical,
+        "rna": data.rna,
+        "mutations": data.mutations.add_prefix("mut_"),
+    }
+
+    if "mutation_class" in selected_blocks:
+        mutation_classes = aligned_mutation_classes(
+            data.patient_id,
+            MUTATION_CLASS_GENES,
+            CLASSIFICATION_MUTATION_CLASSES,
+        )
+        mutation_classes, _ = filter_rare_gene_classes(
+            mutation_classes, MIN_GENE_CARRIERS
+        )
+        tables["mutation_class"] = mutation_classes.add_prefix("mut_class_")
+
+    features = pd.concat([tables[block] for block in selected_blocks], axis=1)
     numeric = list(features.select_dtypes(include="number").columns)
     categorical = list(features.columns.difference(numeric, sort=False))
+
+    numeric_steps = [("impute", SimpleImputer(strategy="median"))]
+    if scale:
+        numeric_steps.append(("scale", StandardScaler()))
+
     preprocess = ColumnTransformer([
-        ("numeric", Pipeline([
-            ("impute", SimpleImputer(strategy="median")),
-            ("scale", StandardScaler()),
-        ]), numeric),
-        ("categorical", OneHotEncoder(handle_unknown="ignore", sparse_output=False),
-         categorical),
+        ("numeric", Pipeline(numeric_steps), numeric),
+        (
+            "categorical",
+            OneHotEncoder(handle_unknown="ignore", sparse_output=False),
+            categorical,
+        ),
     ])
     return features, preprocess
 
