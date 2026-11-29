@@ -15,8 +15,9 @@ from common import (
 SEED = 0
 N_FOLDS = 5
 TARGET = "pam50"
+# TARGET = "cancer_type_detailed"
 
-FEATURE_SETS = ("clinical_rna",)
+FEATURE_SETS = ("clinical_rna_mutations",)
 # Run a subset: FEATURE_SETS = ("mutations", "mutation_class")
 # Run one set: FEATURE_SETS = ("clinical_rna_mutation_class",)
 

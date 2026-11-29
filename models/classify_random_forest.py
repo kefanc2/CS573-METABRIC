@@ -16,7 +16,8 @@ SEED = 0
 N_FOLDS = 5
 TARGET = "pam50"
 
-FEATURE_SETS = ("clinical_rna",)
+# FEATURE_SETS = ("clinical_rna_mutations",)
+FEATURE_SETS = ("clinical", "rna", "mutations", "clinical_rna", "clinical_mutations", "rna_mutations", "clinical_rna_mutations")
 # Run selected groups: FEATURE_SETS = ("clinical", "rna", "mutations")
 # Run one group: FEATURE_SETS = ("clinical_rna_mutations",)
 
