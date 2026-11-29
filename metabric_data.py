@@ -199,6 +199,25 @@ def clinical_features(df: pd.DataFrame) -> pd.DataFrame:
     )
 
 
+def survival_clinical_features(df: pd.DataFrame) -> pd.DataFrame:
+    """Clinical survival predictors from raw METABRIC columns, in patient order."""
+    return pd.DataFrame(
+        {
+            "age": df["age_at_diagnosis"],
+            "grade": df["neoplasm_histologic_grade"],
+            "log_tumor_size": np.log1p(df["tumor_size"]),
+            "log_positive_nodes": np.log1p(df["lymph_nodes_examined_positive"]),
+            "mutation_count": df["mutation_count"],
+            "tumor_stage": df["tumor_stage"],
+            "stage_missing": df["tumor_stage"].isna().astype(np.float32),
+            "er_positive": df["er_status"].eq("Positive").astype(np.float32),
+            "pr_positive": df["pr_status"].eq("Positive").astype(np.float32),
+            "her2_positive": df["her2_status"].eq("Positive").astype(np.float32),
+        },
+        index=df.index,
+    )
+
+
 def survival_table(df: pd.DataFrame) -> pd.DataFrame:
     """One row per patient with follow-up time and two event indicators.
 
