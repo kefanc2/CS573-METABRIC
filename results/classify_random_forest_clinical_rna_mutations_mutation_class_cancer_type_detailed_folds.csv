@@ -1,0 +1,6 @@
+model,fold,n_test,accuracy,balanced_accuracy,macro_f1
+random_forest_clinical_rna_mutations_mutation_class,1,378,0.7962962962962963,0.20714285714285716,0.19104568838180616
+random_forest_clinical_rna_mutations_mutation_class,2,378,0.798941798941799,0.22076190476190477,0.2149480712166172
+random_forest_clinical_rna_mutations_mutation_class,3,378,0.791005291005291,0.19933333333333333,0.17666174298375187
+random_forest_clinical_rna_mutations_mutation_class,4,377,0.7931034482758621,0.20556321839080458,0.18935459940652818
+random_forest_clinical_rna_mutations_mutation_class,5,377,0.7957559681697612,0.2,0.1772525849335303

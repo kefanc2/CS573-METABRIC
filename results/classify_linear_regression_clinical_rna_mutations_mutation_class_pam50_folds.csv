@@ -1,0 +1,6 @@
+model,fold,n_test,accuracy,balanced_accuracy,macro_f1
+linear_regression_clinical_rna_mutations_mutation_class,1,380,0.6368421052631579,0.5646357159464577,0.5862097606775062
+linear_regression_clinical_rna_mutations_mutation_class,2,380,0.6052631578947368,0.5456899558242269,0.559457983835208
+linear_regression_clinical_rna_mutations_mutation_class,3,380,0.6578947368421053,0.5845687879895042,0.6062943467854381
+linear_regression_clinical_rna_mutations_mutation_class,4,379,0.5936675461741425,0.532017037124564,0.5508222352861792
+linear_regression_clinical_rna_mutations_mutation_class,5,379,0.6226912928759895,0.5661686459320731,0.5788105856440767

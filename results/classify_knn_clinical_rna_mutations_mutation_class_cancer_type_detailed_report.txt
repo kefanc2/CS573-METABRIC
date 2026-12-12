@@ -1,0 +1,11 @@
+                                           precision    recall  f1-score   support
+
+                                   Breast      0.000     0.000     0.000        17
+         Breast Invasive Ductal Carcinoma      0.802     0.979     0.882      1500
+        Breast Invasive Lobular Carcinoma      0.276     0.056     0.094       142
+ Breast Invasive Mixed Mucinous Carcinoma      0.000     0.000     0.000        22
+Breast Mixed Ductal and Lobular Carcinoma      0.111     0.014     0.026       207
+
+                                 accuracy                          0.784      1888
+                                macro avg      0.238     0.210     0.200      1888
+                             weighted avg      0.670     0.784     0.710      1888

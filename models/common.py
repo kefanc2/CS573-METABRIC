@@ -73,6 +73,14 @@ FIGURES = ROOT / "figures"
 # }
 
 DETAILED_TARGET = "cancer_type_detailed"
+DETAILED_LABEL_MAP = {
+    "Breast Invasive Ductal Carcinoma": "BIDC",
+    "Breast Invasive Lobular Carcinoma": "BILC",
+    "Breast Mixed Ductal and Lobular Carcinoma": "BMDLC",
+    "Breast Invasive Mixed Mucinous Carcinoma": "BIMMC",
+    "Breast": "Breast",
+    "Metaplastic Breast Cancer": "MBC",
+}
 CLASSIFICATION_TARGETS = {
     DETAILED_TARGET: (DETAILED_TARGET, None, DETAILED_TARGET),
     "pam50": (PAM50_COL, PAM50_MODELED, "PAM50"),
@@ -450,8 +458,15 @@ def _plot_confusion(y_true, y_pred, labels, path: Path, task: str) -> None:
     image = ax.imshow(matrix, cmap="Blues", vmin=0, vmax=1)
     ax.set_xticks(range(len(labels)))
     ax.set_yticks(range(len(labels)))
-    ax.set_xticklabels(labels, rotation=40, ha="right")
-    ax.set_yticklabels(labels)
+    # ax.set_xticklabels(labels, rotation=40, ha="right")
+    # ax.set_yticklabels(labels)
+    display_labels = [
+        DETAILED_LABEL_MAP.get(label, label)
+        for label in labels
+    ]
+
+    ax.set_xticklabels(display_labels, rotation=40, ha="right")
+    ax.set_yticklabels(display_labels)
     ax.set_xlabel("Predicted")
     ax.set_ylabel(f"True {task}")
     for i in range(len(labels)):

@@ -10,7 +10,8 @@ from common import cross_validate_classifier, load_classification, save_classifi
 
 SEED = 0
 N_FOLDS = 5
-TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
+# TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
+TARGET = "cancer_type_detailed"
 
 
 def build_model():

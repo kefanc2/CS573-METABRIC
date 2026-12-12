@@ -20,7 +20,8 @@ from common import cross_validate_classifier, load_classification, save_classifi
 # --- edit these -------------------------------------------------------------
 SEED = 0
 N_FOLDS = 5
-TARGET = "pam50"  # "pam50", "3-gene", or "intclust"
+# TARGET = "pam50"  # "pam50", "3-gene", or "intclust"
+TARGET = "cancer_type_detailed"  # "pam50", "3-gene", or "intclust"
 STRATEGY = "most_frequent"
 # ----------------------------------------------------------------------------
 
@@ -31,7 +32,13 @@ def build_model():
 
 def main():
     data = load_classification(TARGET)
-    print(f"{data.task}  majority class  n={len(data.y)}  classes={data.classes}")
+    model_name = f"majority_{TARGET}"
+
+    print(
+        f"{data.task}  majority class  "
+        f"n={len(data.y)}  classes={data.classes}"
+    )
+
     scores, oof = cross_validate_classifier(
         build_model(),
         data.clinical,
@@ -39,9 +46,12 @@ def main():
         data.classes,
         N_FOLDS,
         SEED,
-        model_name="majority",
+        model_name=model_name,
     )
-    save_classification_result("classify_majority", data, scores, oof)
+
+    save_classification_result(
+        f"classify_{model_name}", data, scores, oof
+    )
 
 
 if __name__ == "__main__":

@@ -1,0 +1,76 @@
+from pathlib import Path
+import matplotlib.pyplot as plt
+from metabric_data import load, ROOT
+
+INCLUDE_RARE_CLASSES = False
+
+LABEL_MAP = {
+    "Breast Invasive Ductal Carcinoma": "BIDC",
+    "Breast Invasive Lobular Carcinoma": "BILC",
+    "Breast Mixed Ductal and Lobular Carcinoma": "BMDLC",
+    "Breast Invasive Mixed Mucinous Carcinoma": "BIMMC",
+    "Breast": "Breast",
+    "Metaplastic Breast Cancer": "MBC",
+}
+
+
+def main():
+    df = load()
+
+    # Count samples in each class
+    counts = df["cancer_type_detailed"].value_counts()
+
+    # Exclude classes with fewer than two samples
+    if not INCLUDE_RARE_CLASSES:
+        counts = counts[counts >= 2]
+
+    counts = counts.sort_values(ascending=False)
+
+    labels = [
+        LABEL_MAP.get(label, label)
+        for label in counts.index
+    ]
+
+    # Plot horizontal bar chart
+    fig, ax = plt.subplots(figsize=(3.5, 2.5))
+
+    bars = ax.barh(
+        labels,
+        counts.to_numpy(),
+        color="#4477AA"
+    )
+
+    ax.invert_yaxis()
+
+    # Display sample counts
+    ax.bar_label(bars, fmt="%d", padding=4, fontsize=9)
+
+    ax.set_xlim(0, counts.max() * 1.18)
+    ax.set_xlabel("Number of samples", fontsize=10)
+    ax.set_ylabel("Cancer type", fontsize=10)
+    ax.tick_params(labelsize=9)
+
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", alpha=0.2)
+
+    ax.spines[["top", "right"]].set_visible(False)
+
+    fig.tight_layout()
+
+    # Save figures
+    out = ROOT / "figures"
+    out.mkdir(parents=True, exist_ok=True)
+
+    for ext in ("png", "pdf"):
+        path = out / f"cancer_type_distribution.{ext}"
+        fig.savefig(path, dpi=300, bbox_inches="tight")
+        print(f"Saved: {path}")
+
+    print(counts.to_string())
+    print(f"Total plotted samples: {counts.sum()}")
+
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    main()

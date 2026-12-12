@@ -1,0 +1,1889 @@
+patient_id,label,oof_prediction
+0,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+8,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+10,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+14,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+22,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+28,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+35,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+36,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+39,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+45,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+46,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+48,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+50,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+53,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+54,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+56,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+60,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+62,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+64,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+66,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+68,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+79,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+81,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+83,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+93,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+95,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+97,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+100,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+101,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+102,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+106,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+107,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+108,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+109,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+111,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+112,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+113,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+114,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+115,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+116,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+117,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+119,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+120,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+121,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+122,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+123,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+124,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+125,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+126,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+127,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+128,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+129,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+130,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+131,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+133,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+134,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+135,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+136,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+138,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+139,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+140,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+142,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+143,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+144,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+145,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+146,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+147,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+148,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+149,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+150,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+151,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+152,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+154,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+155,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+157,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+162,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+163,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+164,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+165,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+166,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+167,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+168,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+170,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+171,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+172,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+173,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+174,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+175,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+176,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+177,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+178,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+179,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+180,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+181,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+184,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+188,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+189,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+191,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+192,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+193,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+194,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+195,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+197,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+198,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+199,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+200,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+201,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+202,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+203,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+204,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+205,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+206,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+207,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+209,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+211,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+214,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+215,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+218,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+220,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+221,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+222,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+223,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+224,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+225,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+226,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+227,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+228,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+229,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+230,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+231,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+232,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+233,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+234,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+235,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+236,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+238,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+239,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+241,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+242,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+243,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+244,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+245,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+247,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+248,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+249,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+253,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+256,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+257,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+258,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+259,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+260,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+261,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+262,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+263,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+264,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+265,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+266,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+268,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+269,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+270,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+272,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+273,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+275,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+278,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+279,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+280,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+282,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+284,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+285,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+286,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+287,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+288,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+289,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+290,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+291,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+292,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+293,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+294,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+295,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+301,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+302,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+303,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+304,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+305,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+306,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+307,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+308,Breast,Breast Invasive Ductal Carcinoma
+309,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+310,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+311,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+312,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+313,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+314,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+315,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+316,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+317,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+318,Breast,Breast Invasive Ductal Carcinoma
+319,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+320,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+321,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+322,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+324,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+325,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+336,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+339,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+340,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+342,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+343,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+344,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+345,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+346,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+348,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+349,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+350,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+352,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+353,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+354,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+356,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+358,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+359,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+360,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+361,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+362,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+363,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+364,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+365,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+366,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+367,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+368,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+369,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+370,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+371,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+372,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+373,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+374,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+375,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+377,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+378,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+379,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+380,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+381,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+382,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+383,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+384,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+385,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+386,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+388,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+389,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+391,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+392,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+393,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+394,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+395,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+396,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+397,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+398,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+399,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+400,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+401,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+402,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+404,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+406,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+410,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+411,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+412,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+413,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+414,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+417,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+418,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+419,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+420,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+421,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+422,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+424,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+425,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+426,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+427,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+428,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+429,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+431,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+434,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+436,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+437,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+438,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+439,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+440,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+442,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+443,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+444,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+445,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+446,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+449,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+451,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+452,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+453,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+454,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+455,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+458,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+459,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+460,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+462,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+463,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+464,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+465,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+466,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+467,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+468,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+469,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+470,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+471,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+472,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+474,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+475,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+476,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+478,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+479,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+480,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+481,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+482,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+483,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+484,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+485,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+486,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+487,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+488,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+489,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+490,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+491,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+492,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+494,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+495,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+496,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+497,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+500,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+501,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+502,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+503,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+504,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+505,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+506,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+507,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+508,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+509,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+510,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+511,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+512,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+513,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+516,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+517,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+519,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+521,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+524,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+525,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+526,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+527,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+528,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+529,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+531,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+532,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+534,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+535,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+536,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+537,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+538,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+540,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+541,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+542,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+544,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+545,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+550,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+551,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+552,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+553,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+554,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+558,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+559,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+568,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+569,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+570,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+571,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+573,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+574,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+575,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+576,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+577,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+578,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+579,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+580,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+581,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+582,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+583,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+584,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+585,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+586,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+587,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+588,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+589,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+590,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+591,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+593,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+594,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+596,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+597,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+598,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+599,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+600,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+601,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+603,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+605,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+606,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+607,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+608,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+609,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+610,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+611,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+613,Breast,Breast Invasive Ductal Carcinoma
+614,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+615,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+616,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+617,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+618,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+619,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+620,Breast,Breast Invasive Ductal Carcinoma
+621,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+623,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+624,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+626,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+627,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+628,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+630,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+631,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+632,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+634,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+636,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+637,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+638,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+639,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+640,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+641,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+642,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+643,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+644,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+646,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+649,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+650,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+652,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+653,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+654,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+655,Breast,Breast Invasive Ductal Carcinoma
+656,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+657,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+658,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+659,Breast,Breast Invasive Ductal Carcinoma
+660,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+661,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+662,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+663,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+664,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+666,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+869,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+872,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+874,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+877,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+880,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+882,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+884,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+891,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+893,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+895,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+897,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+899,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+901,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+904,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+906,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2513,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2517,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2536,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2556,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2564,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2610,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2613,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2614,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2616,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2617,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2618,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2624,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2626,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2629,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2632,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2634,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2642,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2643,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2645,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2669,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2686,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2705,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2708,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2711,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2712,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2718,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2721,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2724,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2725,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2728,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2730,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2735,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2742,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2744,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2745,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2747,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2749,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2750,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2752,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2753,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2754,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2758,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2760,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2763,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+2764,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2765,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2767,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2769,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2770,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2771,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2772,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2774,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2778,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2779,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2781,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2786,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2790,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2791,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2792,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2793,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2795,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2796,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2797,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2801,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2803,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2814,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2815,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2819,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2820,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2823,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2827,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2833,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2834,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2835,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2838,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2840,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2842,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2843,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2844,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2845,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2846,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2847,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2848,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2849,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2850,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2851,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2853,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+2854,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2857,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2858,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2863,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+2867,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2895,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2896,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2900,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2901,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2904,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2912,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2916,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2917,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2919,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+2922,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2923,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2927,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2929,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2931,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2932,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2933,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2939,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2944,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2947,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2951,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2952,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2953,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2954,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2957,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2960,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2963,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2964,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2966,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2969,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2970,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2971,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2977,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2983,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2984,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2990,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+2993,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2994,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2996,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+2999,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3001,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3002,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3005,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3006,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3007,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3008,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3013,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3014,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3016,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3021,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3025,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3026,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3028,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3031,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3032,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3033,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3035,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3037,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3046,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3049,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3050,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3057,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3058,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3060,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3062,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3063,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3064,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3067,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3079,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3083,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3085,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3088,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3092,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3102,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3103,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3104,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3105,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3110,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3121,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3122,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3123,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3153,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3165,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3167,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3171,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3181,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3211,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3218,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3222,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3228,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3235,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3252,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+3253,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3254,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3266,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3271,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3272,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3275,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3277,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3292,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3295,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3297,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3298,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3300,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3301,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3303,Breast,Breast Invasive Ductal Carcinoma
+3328,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3329,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3341,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3344,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3350,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3351,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3355,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3357,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3360,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3361,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3363,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3365,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3367,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3371,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3378,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3379,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3381,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3382,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3383,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3386,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3388,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3389,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3395,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3396,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3402,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3403,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3412,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3417,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3429,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3430,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3435,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3436,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3437,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3439,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3450,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3452,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3453,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3459,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3462,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3466,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3467,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3470,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3476,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3479,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3487,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3488,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3490,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3492,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3497,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3500,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3502,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3506,Breast,Breast Invasive Ductal Carcinoma
+3510,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3525,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3526,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3528,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3530,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3536,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3545,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3548,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3556,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3567,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3576,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3582,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3600,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3606,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3614,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3702,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3706,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3707,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3711,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3748,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3752,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3754,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3781,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3797,Breast,Breast Invasive Ductal Carcinoma
+3824,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3838,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3840,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3842,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3850,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3852,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3854,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+3865,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3866,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3871,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3874,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+3978,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4000,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4001,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4003,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4004,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4005,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4008,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4010,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4011,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4012,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4015,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4017,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4018,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4024,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4033,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4046,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4059,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4079,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4091,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4098,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4119,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4120,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4126,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4127,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4139,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4140,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4141,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4145,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4146,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4148,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4154,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4171,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4173,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4189,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4212,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4213,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4222,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4224,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4230,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4233,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4234,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4235,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4236,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4250,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4254,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4264,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4266,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4270,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4274,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4276,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4278,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4281,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4282,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4283,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4289,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4292,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4293,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4300,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4303,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4306,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4310,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4313,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4317,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4318,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4322,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4323,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4324,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4328,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4329,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4331,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4332,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4333,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4339,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4341,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4342,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4343,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4348,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4350,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4351,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4353,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4354,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4357,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4360,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4362,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4368,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4374,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4375,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4381,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4390,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4395,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4407,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4408,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4416,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4417,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4418,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4421,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4426,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4434,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4442,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4484,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4529,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4548,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4557,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4564,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4578,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4591,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4593,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4598,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4599,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4601,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4602,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4603,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4607,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4616,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4618,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4621,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4622,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4623,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4626,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4627,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4630,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4633,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4634,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4639,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4640,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4641,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4642,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4643,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4644,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4648,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4649,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4651,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4653,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4654,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4655,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4660,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4661,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4663,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4665,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4666,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4667,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4669,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4670,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4671,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4672,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4673,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4674,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4675,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4679,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4681,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4682,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4685,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4686,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4687,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4688,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4691,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4692,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4694,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4695,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4696,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4697,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4698,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4701,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4702,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4704,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4705,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4706,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4707,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4708,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4709,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4710,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4711,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4712,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4714,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4715,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4716,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4717,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4718,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4719,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4721,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4722,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4723,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4724,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4725,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4729,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4730,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4731,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4732,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4733,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4735,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4737,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4738,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4739,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4741,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4742,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4743,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4744,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4745,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4746,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4749,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4750,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4752,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4757,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4758,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4760,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4762,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4763,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4764,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4767,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4769,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4770,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4771,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4778,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4779,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4782,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4784,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4785,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4787,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4790,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4791,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4792,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4793,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4794,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4796,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4797,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4798,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4800,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4801,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4802,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4805,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4806,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4809,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4814,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4818,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4820,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4822,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4825,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4827,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4828,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4829,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4832,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4834,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4836,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4838,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4839,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4843,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4845,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4846,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4849,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4851,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4853,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4855,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4858,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4859,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4860,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4862,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4865,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4866,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4867,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4869,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4870,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4871,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4872,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4873,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4876,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4878,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4879,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4880,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4881,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4882,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4883,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4886,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4887,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4888,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4893,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4894,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4896,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4897,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4898,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4899,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4900,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4904,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4906,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4908,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4911,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4912,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4925,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4928,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4929,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4930,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4931,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4933,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4934,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4935,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4937,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4938,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4941,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4942,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4944,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4945,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4949,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4950,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4952,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4956,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4957,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4959,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4961,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4962,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4965,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4966,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4967,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4968,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4969,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4970,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4974,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4976,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4977,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4978,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4981,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4982,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4986,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4987,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4991,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4992,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4993,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4994,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4996,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+4998,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+4999,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5001,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5004,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5008,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5011,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5013,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5014,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5015,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5017,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5018,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5019,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5020,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5027,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5033,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+5035,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5039,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5040,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5041,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5043,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5044,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5045,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5048,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5049,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5050,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5052,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5053,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5054,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5057,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5058,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5059,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5060,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5061,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5062,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5063,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5064,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5065,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5066,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5068,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5070,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5072,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5073,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5074,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5078,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5079,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5081,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5084,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5086,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5088,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5092,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5093,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5097,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5098,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5100,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5101,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5102,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5105,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5107,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5110,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5113,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5114,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5115,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5116,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5117,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5118,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5119,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5120,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5121,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5122,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5123,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5124,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5126,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5127,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5130,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5134,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5135,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5138,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5139,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5143,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5144,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5145,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5147,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5148,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5150,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5152,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5154,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5155,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5157,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5160,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5161,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5162,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5163,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5164,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5166,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5167,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5169,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5171,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5172,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5173,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5174,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5175,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5177,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5178,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5179,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5182,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5183,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5184,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5185,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5186,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5188,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5189,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5191,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5193,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5195,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5196,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5197,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5199,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5200,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5201,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5204,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5205,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5206,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5208,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5209,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5211,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5212,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5213,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5214,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5215,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5218,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5221,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5222,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5223,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5224,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5225,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5226,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5227,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5228,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5229,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5230,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+5231,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5232,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5233,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5235,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5236,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5238,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5239,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5240,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5243,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5244,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5251,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5253,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5256,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5258,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5259,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5260,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5261,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5264,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5266,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5267,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5268,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5270,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5271,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5272,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5273,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5275,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5277,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5278,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5279,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5280,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5281,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5284,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5287,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5288,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5290,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5291,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5292,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5293,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5294,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5295,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5296,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5298,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5299,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5300,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5305,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5306,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5308,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5310,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5311,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5312,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5313,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5315,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5317,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5318,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5322,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5323,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5324,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5326,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5327,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5328,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5329,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5330,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5331,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5332,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5334,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5335,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5338,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5339,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5341,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5345,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5346,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5347,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5348,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5350,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5351,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5358,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5360,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5361,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5364,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5365,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5366,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5369,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5370,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5373,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5377,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5378,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5381,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5382,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5383,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5386,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5388,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5389,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5390,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5392,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5393,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5395,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5396,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5397,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5398,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5399,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5401,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5402,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5403,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5404,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5406,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5407,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5408,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5409,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5410,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5411,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5412,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5414,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5417,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5418,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5420,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5421,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5422,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5424,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5425,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5426,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5427,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5428,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5429,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5431,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5432,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5433,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5434,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5435,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5440,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5441,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5442,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5444,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5446,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5447,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5450,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5451,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5452,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5453,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5454,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5455,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5457,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5458,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5459,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5463,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5464,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5465,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5468,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5470,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5471,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5472,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5473,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5474,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5475,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5477,Breast,Breast Invasive Ductal Carcinoma
+5478,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5481,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5482,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5483,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5484,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5485,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5486,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5489,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5490,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5491,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5492,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5493,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5495,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5497,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5498,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5499,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5502,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5505,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5510,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5511,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5513,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5514,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5518,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5519,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5520,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5521,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5525,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+5526,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5527,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5529,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5530,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5531,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5532,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5533,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5534,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5535,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5540,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5541,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5543,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5547,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5548,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5549,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5550,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5551,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5552,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5553,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5554,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5556,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5558,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5560,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5562,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5563,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5565,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5566,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5567,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5571,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5572,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5575,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5576,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5577,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5579,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5580,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5582,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5583,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5584,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5588,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5589,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5590,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5591,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5592,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5593,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5596,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5597,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5599,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5601,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5602,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5603,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5604,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5605,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5613,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5614,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5616,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5617,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5620,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5622,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5623,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5624,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5626,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5628,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5629,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5632,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5633,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5634,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5635,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5636,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5638,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5640,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5641,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5642,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5645,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5646,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5647,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5651,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+5652,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5653,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5654,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5655,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+5656,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6001,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6006,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6007,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6008,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6010,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6011,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6012,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6014,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6016,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6017,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6018,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6019,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6021,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6022,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6023,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6024,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6026,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6029,Breast,Breast Invasive Ductal Carcinoma
+6030,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6036,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6039,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6042,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6044,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6047,Breast,Breast Invasive Ductal Carcinoma
+6048,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6049,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6050,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6051,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6052,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6053,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6055,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6058,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6059,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6060,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6062,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6063,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6065,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6068,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6069,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6071,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6075,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6077,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6079,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6080,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6082,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6083,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6085,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6092,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6097,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6098,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6100,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6101,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6103,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6105,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6107,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6108,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6113,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6114,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6116,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6118,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6122,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6124,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6125,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6131,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6133,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6135,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6138,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6141,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6143,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6144,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6145,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6146,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6147,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6149,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6150,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6152,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6154,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6156,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6157,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6160,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6163,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6164,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6167,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6168,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6169,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6171,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6178,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6179,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6181,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6182,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6183,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6184,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6185,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6187,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6188,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6189,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6190,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6192,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6194,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6195,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6200,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6201,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6204,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6207,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6208,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6211,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6212,Breast,Breast Invasive Ductal Carcinoma
+6214,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6217,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+6218,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6223,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6224,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6225,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6226,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6228,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6229,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6231,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6232,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6233,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6234,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6237,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6238,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6239,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6242,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6245,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6246,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6248,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6251,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6253,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6254,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+6256,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6257,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6263,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6271,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6272,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6273,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6280,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6281,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6283,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6284,Breast,Breast Invasive Ductal Carcinoma
+6286,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6287,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6288,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6297,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6300,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6302,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6305,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6306,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6308,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6312,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6314,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+6317,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6318,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6319,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6322,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6327,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+6328,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6329,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6330,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6334,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6336,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6337,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6344,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6346,Breast Invasive Mixed Mucinous Carcinoma,Breast Invasive Ductal Carcinoma
+6358,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+6359,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+6363,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7000,Breast,Breast Invasive Ductal Carcinoma
+7001,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7002,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7003,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7004,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7005,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7006,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7007,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7008,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7009,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7010,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7011,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7012,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7013,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7014,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7015,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7017,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7018,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7019,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7020,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7022,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7023,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7024,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7025,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7026,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7027,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7028,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7029,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7030,Breast,Breast Invasive Ductal Carcinoma
+7031,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7034,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7035,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7036,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7037,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7038,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7039,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7040,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7041,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7042,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7043,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7044,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7045,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7046,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7048,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7049,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7050,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7051,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7052,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7053,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7054,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7055,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7056,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7057,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7058,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7060,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7061,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7062,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7063,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7065,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7066,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7067,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7068,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7069,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7070,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7071,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7072,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7073,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7074,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7075,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7076,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7077,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7078,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7079,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7080,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7081,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7082,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7083,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7085,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7086,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7087,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7088,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7089,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7090,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7091,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7092,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7093,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7094,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7095,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7096,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7097,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7099,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7100,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7101,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7102,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7104,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7106,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7107,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7109,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7111,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7112,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7113,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7114,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7115,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7116,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7118,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7119,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7121,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7122,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7123,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7124,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7127,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7130,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7131,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7132,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7133,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7135,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7137,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7138,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7140,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7141,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7142,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7143,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7144,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7145,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7147,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7149,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7150,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7151,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7152,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7153,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7154,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7155,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7157,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7158,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7159,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7160,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7161,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7162,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7163,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7164,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7165,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7167,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7168,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7170,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7171,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7172,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7173,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7174,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7176,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7181,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7182,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7185,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7186,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7187,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7189,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7193,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7194,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7195,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7196,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7197,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7198,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7199,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7200,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7201,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7205,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7207,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7208,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7212,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7215,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7216,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7217,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7218,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7219,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7220,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7225,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7226,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7227,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7228,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7229,Breast Mixed Ductal and Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7230,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7231,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7232,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7233,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7234,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7235,Breast,Breast Invasive Ductal Carcinoma
+7237,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7238,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7241,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7243,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7244,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7249,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7250,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7251,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7252,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7253,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7254,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7256,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7258,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7260,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7262,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7263,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7264,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7266,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7267,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7268,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7269,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7270,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7273,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7275,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7276,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7277,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7278,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7279,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7280,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7281,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7283,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7284,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7285,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7286,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7287,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7288,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7289,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7291,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7292,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7293,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7294,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7295,Breast Invasive Lobular Carcinoma,Breast Invasive Ductal Carcinoma
+7296,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7297,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7298,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma
+7299,Breast Invasive Ductal Carcinoma,Breast Invasive Ductal Carcinoma

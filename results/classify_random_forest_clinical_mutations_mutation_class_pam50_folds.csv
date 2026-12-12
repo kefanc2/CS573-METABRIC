@@ -1,0 +1,6 @@
+model,fold,n_test,accuracy,balanced_accuracy,macro_f1
+random_forest_clinical_mutations_mutation_class,1,380,0.5447368421052632,0.5108209884744411,0.5061706176306401
+random_forest_clinical_mutations_mutation_class,2,380,0.5447368421052632,0.5091541557334397,0.497460161816968
+random_forest_clinical_mutations_mutation_class,3,380,0.5710526315789474,0.536994442045593,0.5309479145961704
+random_forest_clinical_mutations_mutation_class,4,379,0.554089709762533,0.5269927105948612,0.5122933241093047
+random_forest_clinical_mutations_mutation_class,5,379,0.5171503957783641,0.49748849828773106,0.4876000714836876
