@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""Multiclass k-nearest neighbors classification.
-
-    python models/classify_knn.py
-"""
 
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import make_pipeline
@@ -17,7 +13,7 @@ from common import (
 
 SEED = 0
 N_FOLDS = 5
-# TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
+# TARGET = "pam50"  # "cancer_type_detailed", "pam50", "3-gene", and "intclust".
 TARGET = "cancer_type_detailed" 
 FEATURE_SETS = ("clinical_rna_mutations_mutation_class",) # "Choose a feature set from {CLASSIFICATION_FEATURE_SETS}"
 N_NEIGHBORS = 5

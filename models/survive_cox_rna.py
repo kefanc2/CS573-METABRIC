@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Ridge Cox model with clinical covariates, PAM50, mutations, and mRNA principal components.
-
-The principal components are fit on the training fold only. This script asks
-whether expression adds concordance once PAM50 is already in the model.
-Change N_COMPONENTS to keep more or fewer components.
-
-    python models/survive_cox_rna.py
-"""
 
 import sys
 from pathlib import Path

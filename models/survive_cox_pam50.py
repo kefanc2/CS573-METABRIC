@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Ridge Cox model with clinical covariates, PAM50, and TP53/PIK3CA mutations.
-
-PAM50 is one-hot coded with LumA as the reference, so each subtype coefficient
-is a contrast versus LumA. This is the survival model to read hazard ratios from.
-
-    python models/survive_cox_pam50.py
-"""
-
 import sys
 from pathlib import Path
 

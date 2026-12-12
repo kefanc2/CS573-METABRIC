@@ -1,20 +1,4 @@
 #!/usr/bin/env python3
-"""Ridge Cox model with clinical covariates, PAM50, and mutation class.
-
-Replaces the binary TP53 / PIK3CA flags with:
-
-- ``count_<class>``: how many panel tokens are missense, nonsense, frameshift,
-  splice, in-frame deletion, insertion, or silent. These are scaled, so a
-  hazard ratio is per standard deviation of that count.
-- ``<gene>_<class>``: 1 if that gene carries that class. These stay 0/1, so a
-  hazard ratio is for carrying that class versus not. LumA is the PAM50 reference.
-
-The binary ``tp53_mut`` and ``pik3ca_mut`` columns are not included; they would
-repeat the class indicators. ``mutation_count`` is left out for the same reason.
-Add either name back into NUMERIC or BINARY to put it in.
-
-    python models/survive_cox_mutation_class.py
-"""
 
 import sys
 from pathlib import Path

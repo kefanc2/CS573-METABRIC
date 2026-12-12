@@ -1,16 +1,3 @@
-"""Loaders and column roles for METABRIC_RNA_Mutation.csv.
-
-The file is one row per patient (n=1904) and three blocks of columns:
-
-- clinical, columns 0-30: pathology, receptors, treatment, subtype labels, survival
-- mRNA, columns 31-519: 489 genes, already z-scored across the cohort (mean 0, sd 1)
-- mutations, columns 520-692: 173 genes; "0" means wild type, otherwise a protein change
-
-``overall_survival`` is 1 when the patient was alive at last follow-up and 0 when
-they had died. ``overall_survival_months`` is the follow-up time. Death cause is
-in ``death_from_cancer`` (Living, Died of Disease, Died of Other Causes).
-"""
-
 import re
 from pathlib import Path
 
@@ -68,9 +55,6 @@ def mutation_indicators(df: pd.DataFrame, mutation_cols: list[str]) -> pd.DataFr
     return indicators
 
 
-# Functional classes read off the protein-change string. "insertion" also covers
-# delins and duplication, which are rare in this file. Frameshifts are the
-# tokens that contain "fs"; an in-frame deletion does not.
 MUTATION_CLASSES = (
     "missense",
     "nonsense",

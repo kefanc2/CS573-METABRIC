@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""Multiclass support vector classification with an RBF kernel.
-
-    python models/classify_svm.py
-"""
 
 from sklearn.svm import SVC
 from sklearn.pipeline import make_pipeline
@@ -17,8 +13,8 @@ from common import (
 
 SEED = 0
 N_FOLDS = 5
-# TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
-TARGET = "cancer_type_detailed" 
+
+TARGET = "cancer_type_detailed" # "cancer_type_detailed", "pam50", "3-gene", or "intclust"
 FEATURE_SETS = ("clinical_rna_mutations_mutation_class",) # "Choose a feature set from {CLASSIFICATION_FEATURE_SETS}"
 C = 1.0
 

@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""One-variable survival baseline: age at diagnosis.
-
-Older age is scored as higher risk. No model is fit. The concordance index is
-the floor for the Cox and ensemble scripts.
-
-    python models/survive_age.py
-"""
 
 import sys
 from pathlib import Path

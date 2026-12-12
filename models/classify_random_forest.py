@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Run random forest classification with selectable METABRIC feature sets."""
 
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import make_pipeline
@@ -15,7 +14,7 @@ from common import (
 SEED = 0
 N_FOLDS = 5
 # TARGET = "pam50"
-TARGET = "cancer_type_detailed" 
+TARGET = "cancer_type_detailed" # "cancer_type_detailed", "pam50", "3-gene", or "intclust"
 
 FEATURE_SETS = ("clinical_rna_mutations_mutation_class",)
 # FEATURE_SETS = ("clinical", "rna", "mutations_mutation_class", "clinical_rna", "clinical_mutations_mutation_class", "rna_mutations_mutation_class", "clinical_rna_mutations_mutation_class")

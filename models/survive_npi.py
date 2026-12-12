@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""One-variable survival baseline: Nottingham prognostic index.
-
-Higher NPI is scored as higher risk. NPI is already a function of size, grade,
-and nodes, so the Cox scripts do not enter it next to those covariates.
-
-    python models/survive_npi.py
-"""
 
 import sys
 from pathlib import Path

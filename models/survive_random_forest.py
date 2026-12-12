@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Random survival forest on clinical covariates, PAM50, and TP53/PIK3CA.
-
-Same covariates as models/survive_cox_pam50.py. The forest predicts a risk
-score (higher means the event is expected sooner). Concordance is the score.
-
-    python models/survive_random_forest.py
-"""
 
 import sys
 from pathlib import Path

@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""One-variable survival baseline: log(1 + positive lymph nodes).
-
-More positive nodes are scored as higher risk. No model is fit.
-
-    python models/survive_nodes.py
-"""
 
 import sys
 from pathlib import Path

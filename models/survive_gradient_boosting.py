@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Gradient boosting survival on clinical covariates, PAM50, and TP53/PIK3CA.
-
-Same covariates as models/survive_cox_pam50.py. Use this when you want a
-nonlinear check on that Cox model. The score is concordance, not a hazard ratio.
-
-    python models/survive_gradient_boosting.py
-"""
 
 import sys
 from pathlib import Path

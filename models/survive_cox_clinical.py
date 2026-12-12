@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""Ridge Cox model on clinical covariates, without subtype or mutation indicators.
-
-Numeric covariates are median-imputed and scaled inside each training fold.
-Binary covariates stay 0/1. Add a name to NUMERIC or BINARY to include it.
-The column names are the ones built in models/common.py (load_survival).
-
-NPI is omitted on purpose: it is computed from size, grade, and nodes.
-
-    python models/survive_cox_clinical.py
-"""
 
 import sys
 from pathlib import Path

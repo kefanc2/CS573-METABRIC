@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Majority-class baseline for subtype classification.
-
-Predicts the most common training label for every patient. The features are
-ignored. Use this number as the floor the other classifiers have to beat.
-
-    python models/classify_majority.py
-"""
 
 import sys
 from pathlib import Path
@@ -20,8 +13,8 @@ from common import cross_validate_classifier, load_classification, save_classifi
 # --- edit these -------------------------------------------------------------
 SEED = 0
 N_FOLDS = 5
-# TARGET = "pam50"  # "pam50", "3-gene", or "intclust"
-TARGET = "cancer_type_detailed"  # "pam50", "3-gene", or "intclust"
+
+TARGET = "cancer_type_detailed"  # "cancer_type_detailed", "pam50", "3-gene", or "intclust"
 STRATEGY = "most_frequent"
 # ----------------------------------------------------------------------------
 

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Run logistic regression with selectable METABRIC feature sets."""
 
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
@@ -15,7 +14,7 @@ from common import (
 SEED = 0
 N_FOLDS = 5
 # TARGET = "pam50"
-TARGET = "cancer_type_detailed"
+TARGET = "cancer_type_detailed" # "cancer_type_detailed", "pam50", "3-gene", and "intclust".
 
 FEATURE_SETS = ("clinical_rna_mutations_mutation_class",)
 # Run a subset: FEATURE_SETS = ("mutations", "mutation_class")

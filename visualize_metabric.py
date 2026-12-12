@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Plot the structure and distributions of METABRIC_RNA_Mutation.csv.
-
-Writes PNGs to figures/ and a text profile to results/data_profile.txt.
-
-Usage:
-    python visualize_metabric.py
-"""
-
 from pathlib import Path
 
 import matplotlib

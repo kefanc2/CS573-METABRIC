@@ -17,10 +17,8 @@ LABEL_MAP = {
 def main():
     df = load()
 
-    # Count samples in each class
     counts = df["cancer_type_detailed"].value_counts()
 
-    # Exclude classes with fewer than two samples
     if not INCLUDE_RARE_CLASSES:
         counts = counts[counts >= 2]
 
@@ -31,7 +29,6 @@ def main():
         for label in counts.index
     ]
 
-    # Plot horizontal bar chart
     fig, ax = plt.subplots(figsize=(3.5, 2.5))
 
     bars = ax.barh(
@@ -42,7 +39,6 @@ def main():
 
     ax.invert_yaxis()
 
-    # Display sample counts
     ax.bar_label(bars, fmt="%d", padding=4, fontsize=9)
 
     ax.set_xlim(0, counts.max() * 1.18)
@@ -57,7 +53,6 @@ def main():
 
     fig.tight_layout()
 
-    # Save figures
     out = ROOT / "figures"
     out.mkdir(parents=True, exist_ok=True)
 

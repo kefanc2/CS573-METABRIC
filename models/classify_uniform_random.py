@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""Uniform random baseline for subtype classification.
-
-    python models/classify_uniform_random.py
-"""
 
 from sklearn.dummy import DummyClassifier
 
@@ -10,8 +6,8 @@ from common import cross_validate_classifier, load_classification, save_classifi
 
 SEED = 0
 N_FOLDS = 5
-# TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
-TARGET = "cancer_type_detailed"
+
+TARGET = "cancer_type_detailed" # "cancer_type_detailed", "pam50", "3-gene", or "intclust"
 
 
 def build_model():

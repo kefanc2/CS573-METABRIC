@@ -1,19 +1,3 @@
-"""Data loading and cross-validation shared by the model scripts.
-
-This module does not choose a model. Each script under models/ builds its own
-estimator. What is here:
-
-- load_classification(): patients, label, and the three feature blocks
-- load_survival(): one row per patient with time, event, and covariates
-- cross_validate_classifier() and cross_validate_survival()
-- helpers that write a scores table, out-of-fold predictions, and a confusion plot
-
-Run a script rather than this file, for example:
-
-    python models/classify_rna_logreg.py
-    python models/survive_cox_pam50.py
-"""
-
 from __future__ import annotations
 from itertools import combinations
 
@@ -481,8 +465,6 @@ def _plot_confusion(y_true, y_pred, labels, path: Path, task: str) -> None:
     print(f"wrote {path}")
 
 
-# Re-exported so survival scripts can build a structured label without
-# importing metabric_data themselves.
 __all__ = [
     "structured_y",
     "load_classification",

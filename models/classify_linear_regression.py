@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""Least-squares classification on one indicator per class.
-
-    python models/classify_linear_regression.py
-"""
 
 import numpy as np
 from sklearn.base import BaseEstimator, ClassifierMixin
@@ -19,7 +15,7 @@ from common import (
 
 SEED = 0
 N_FOLDS = 5
-# TARGET = "pam50"  # Also supports "pam50", "3-gene", and "intclust".
+# TARGET = "pam50"  # "cancer_type_detailed", "pam50", "3-gene", and "intclust".
 TARGET = "cancer_type_detailed"
 # FEATURE_SETS = CLASSIFICATION_FEATURE_SETS
 FEATURE_SETS = ("clinical_rna_mutations_mutation_class",) # "Choose a feature set from {CLASSIFICATION_FEATURE_SETS}"
