@@ -44,6 +44,7 @@ from sklearn.model_selection import StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sksurv.metrics import concordance_index_censored
+from sksurv.nonparametric import CensoringDistributionEstimator
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -296,6 +297,7 @@ def make_survival_preprocessor(
     rna_columns=None,
     n_components=15,
     seed=0,
+    whiten_rna=False,
 ) -> ColumnTransformer:
     """Impute and scale the columns a survival script lists.
 
@@ -335,7 +337,7 @@ def make_survival_preprocessor(
         )
     if rna_columns:
         transformers.append(
-            ("rna", PCA(n_components=n_components, random_state=seed), list(rna_columns))
+            ("rna", PCA(n_components=n_components, random_state=seed, whiten=whiten_rna), list(rna_columns))
         )
     return ColumnTransformer(transformers)
 
@@ -382,6 +384,35 @@ def survival_folds(event, n_folds, seed):
     """Use the same event-stratified splits for risk and time prediction."""
     folds = StratifiedKFold(n_folds, shuffle=True, random_state=seed)
     return folds.split(np.zeros(len(event)), event.astype(int))
+
+
+TIME_ERROR_HORIZON = 240.0
+
+
+def restricted_weights(train, held_out, horizon):
+    """Inverse probability of observing min(T, horizon), estimated on train."""
+    if train["time"].max() < horizon:
+        raise ValueError("The scoring horizon exceeds the training follow-up.")
+    time = held_out["time"]
+    known = held_out["event"] | (time >= horizon)
+    censoring = CensoringDistributionEstimator().fit(train)
+    # Use G(t-) since follow-up through t is sufficient, including a censor at t.
+    needed = np.minimum(time[known], horizon)
+    left = np.searchsorted(censoring.unique_time_, needed, side="left") - 1
+    g = np.ones(len(needed))
+    have_prior_time = left >= 0
+    g[have_prior_time] = censoring.prob_[left[have_prior_time]]
+    if not known.any() or np.any(g <= 0):
+        raise ValueError("Insufficient censoring support for the requested score.")
+    weights = np.zeros(len(held_out))
+    weights[known] = 1.0 / g
+    return weights
+
+
+def restricted_mae(time, months, weights, horizon=TIME_ERROR_HORIZON):
+    """Weighted absolute error after capping follow-up and predictions at the horizon."""
+    errors = np.abs(np.minimum(time, horizon) - np.minimum(months, horizon))
+    return np.average(errors, weights=weights)
 
 
 def observed_time_errors(y, months):

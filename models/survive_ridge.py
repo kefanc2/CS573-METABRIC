@@ -42,10 +42,10 @@ BASELINE_ALPHA = 1.0
 ALPHAS = np.logspace(-4, 6, 21)
 
 
-def build_model():
+def build_model(rna_columns=()):
     """Fit log survival time using weights estimated from training follow-up."""
     return make_pipeline(
-        make_survival_preprocessor(numeric=NUMERIC, binary=BINARY),
+        make_survival_preprocessor(numeric=NUMERIC, binary=BINARY, rna_columns=rna_columns, whiten_rna=True),
         IPCRidge(alpha=BASELINE_ALPHA),
     )
 
@@ -115,13 +115,23 @@ def evaluate(X, y, patient_ids):
     print(f"Mean fold C-index: {scores.c_index.mean():.3f} ± {scores.c_index.std():.3f}")
 
 
-def read_prediction_csv(path):
+def read_prediction_csv(path, rna_columns=()):
+    """Read clinical predictors and, when requested, the training genes in order."""
     patients = pd.read_csv(path, dtype={"patient_id": str})
     try:
         for column in ("er_status", "pr_status", "her2_status"):
             if not patients[column].isin(["Positive", "Negative"]).all():
                 raise ValueError(f"{column} requires a Positive or Negative value for every patient")
-        return patients["patient_id"], survival_clinical_features(patients)[NUMERIC + BINARY]
+        features = survival_clinical_features(patients)[NUMERIC + BINARY]
+        if rna_columns:
+            missing = [gene for gene in rna_columns if gene not in patients.columns]
+            if missing:
+                raise ValueError(f"missing {len(missing)} required RNA column(s), including {missing[0]}")
+            expression = patients[list(rna_columns)].astype(np.float32)
+            if not np.isfinite(expression.to_numpy()).all():
+                raise ValueError("RNA expression z-scores must be finite for every gene and patient")
+            features = features.join(expression)
+        return patients["patient_id"], features
     except KeyError as exc:
         raise ValueError(f"missing input column {exc}") from exc
 
