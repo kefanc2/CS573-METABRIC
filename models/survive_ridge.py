@@ -1,18 +1,3 @@
-"""Predict overall survival time in months with censoring-weighted ridge regression.
-
-    python models/survive_ridge.py
-    python models/survive_ridge.py --predict-csv new_patients.csv > predictions.csv
-
-The default run writes nested five-fold scores, out-of-fold predictions, and
-the alpha search results. Each training set selects alpha by mean inner-fold
-C-index. For a new CSV, the same search runs on the full training cohort
-and the refitted model writes predictions to stdout.
-Supply patient_id, age_at_diagnosis, neoplasm_histologic_grade, tumor_size,
-lymph_nodes_examined_positive, mutation_count, tumor_stage, er_status, pr_status,
-and her2_status. Use METABRIC units and Positive/Negative receptor values.
-Numeric covariates can be blank and are imputed from the training data.
-"""
-
 import argparse
 from pathlib import Path
 import sys

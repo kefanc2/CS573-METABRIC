@@ -1,12 +1,3 @@
-"""Nested dropout and AdamW weight-decay sweep for clinical and RNA survival MLPs.
-
-Run python models/survive_mlp_regularization.py --jobs 10 on ten CPU cores.
-Each outer fold tunes on five inner folds. The original six candidates and an
-expanded-scale grid with the original regularization are controls. Each grid
-selects once by C-index and once by IPCW MAE through 240 months. All arms use
-the original log-normal mean prediction, learning rate, epochs and seeds.
-"""
-
 import argparse
 
 from joblib import Parallel, delayed, parallel_config

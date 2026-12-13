@@ -1,29 +1,3 @@
-"""Compare overall survival models on the original five clinical ridge folds.
-
-    python models/survive_prediction.py
-    python models/survive_prediction.py --model mlp --predict-csv patients.csv > predictions.csv
-    python models/survive_prediction.py --compare-mlp-rna
-    python models/survive_prediction.py --model mlp_rna --predict-csv patients_with_rna.csv
-    python models/survive_prediction.py --model catboost_rna --select-by ipcw_mae --predict-csv patients_with_rna.csv
-    python models/survive_prediction_rna.py
-
-Supply the same raw clinical CSV columns as survive_ridge.py. New-patient
-mode tunes on the complete training cohort. Each AFT model returns mean time
-in months and survival probabilities at 36 and 60 months. Ridge retains its
-original exponentiated log-time prediction. Cox and forest return risk and
-survival probabilities. Larger risk scores indicate shorter survival.
-
-The comparison writes fold metrics, patient-level out-of-fold predictions,
-inner tuning scores, and a summary to results/survival_prediction_*.csv.
-C-index and Brier scores in the summary are fold means. MAE, RMSE and R² are
-computed from all out-of-fold predictions for patients with an observed death.
-The paired MLP comparison writes survive_mlp_rna_*.csv. Both MLPs tune width
-and scale by inner C-index. The RNA model adds 15 training-fold components
-from the 489 METABRIC expression z-scores and requires those genes by name
-in a new-patient CSV. All models support the _rna suffix. The separate
-survive_prediction_rna.py comparison evaluates the five non-MLP models.
-"""
-
 import argparse
 import json
 from pathlib import Path

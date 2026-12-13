@@ -1,5 +1,3 @@
-"""Regression checks for the AFT time scale and fixed-horizon scoring."""
-
 from pathlib import Path
 import sys
 import unittest

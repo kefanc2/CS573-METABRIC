@@ -1,14 +1,3 @@
-"""Compare tree depth and tree count for CatBoost with clinical and RNA inputs.
-
-    python models/survive_catboost_capacity.py --jobs 5
-    python models/survive_catboost_capacity.py --sweep-scale --jobs 5
-
-Each training partition fits its own RNA PCA. The five inner folds select depth
-and iterations by IPCW MAE through 240 months. In addition to that selection
-procedure, report held-out results for each of the six prespecified settings.
-The separate scale sweep fixes depth at four and tree count at 120.
-"""
-
 import argparse
 
 from joblib import Parallel, delayed, parallel_config

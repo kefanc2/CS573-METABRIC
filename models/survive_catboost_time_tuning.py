@@ -1,12 +1,3 @@
-"""Compare C-index and IPCW absolute-time-error selection for clinical CatBoost.
-
-Run with python models/survive_catboost_time_tuning.py. Both selectors use the
-original inner and outer folds, candidate grid, and predicted mean lifetime.
-For IPCW MAE, cap both follow-up and prediction at 240 months. Estimate the
-censoring distribution on the fitting partition of each split. The reported
-observed-death errors and correlations use uncapped times and predictions.
-"""
-
 import pandas as pd
 from sksurv.metrics import concordance_index_censored
 

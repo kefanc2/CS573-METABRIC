@@ -1,13 +1,3 @@
-"""Compare 10 clinical predictors with and without 15 mRNA PCs for non-MLP survival models.
-
-    python models/survive_prediction_rna.py --jobs 5
-
-Both arms use identical nested patient splits. Inner folds tune point predictors
-once by C-index and once by censoring-adjusted MAE through 240 months. Cox and
-random survival forest use their original fixed settings. Reported correlations
-and unrestricted time errors use patients with observed deaths.
-"""
-
 import argparse
 import json
 
