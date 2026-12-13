@@ -3,3 +3,15 @@ __pycache__/
 .DS_Store
 */.DS_Store
 .vscode
+
+# Prediction runs regenerate detailed fold, tuning and patient-level tables.
+/results/survival_prediction_*.csv
+/results/survive_ridge_*.csv
+/results/survive_prediction_rna_*.csv
+/results/survive_mlp_rna_*.csv
+/results/survive_mlp_regularization_*.csv
+/results/survive_catboost_capacity_*.csv
+/results/survive_catboost_scale_*.csv
+/results/survive_catboost_time_tuning_*.csv
+!/results/*_summary.csv
+!/results/survive_catboost_time_tuning_scores.csv

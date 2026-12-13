@@ -20,11 +20,15 @@ from sklearn.metrics import (
     classification_report,
     confusion_matrix,
     f1_score,
+    mean_absolute_error,
+    r2_score,
+    root_mean_squared_error,
 )
 from sklearn.model_selection import StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sksurv.metrics import concordance_index_censored
+from sksurv.nonparametric import CensoringDistributionEstimator
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -43,6 +47,7 @@ from metabric_data import (  # noqa: E402
     mutation_class_table,
     mutation_indicators,
     structured_y,
+    survival_clinical_features,
     survival_table,
 )
 
@@ -254,17 +259,8 @@ def load_survival(endpoint: str = "os") -> SurvivalData:
             "time": follow_up["time"].to_numpy(),
             "event_os": follow_up["event_os"].to_numpy(),
             "event_dss": follow_up["event_dss"].to_numpy(),
-            "age": base["age_at_diagnosis"].to_numpy(),
-            "grade": base["neoplasm_histologic_grade"].to_numpy(),
-            "log_tumor_size": np.log1p(base["tumor_size"].to_numpy()),
-            "log_positive_nodes": np.log1p(base["lymph_nodes_examined_positive"].to_numpy()),
-            "mutation_count": base["mutation_count"].to_numpy(),
-            "tumor_stage": base["tumor_stage"].to_numpy(),
-            "stage_missing": base["tumor_stage"].isna().astype(np.float32),
+            **survival_clinical_features(base),
             "npi": base["nottingham_prognostic_index"].to_numpy(),
-            "er_positive": (base["er_status"] == "Positive").astype(np.float32),
-            "pr_positive": (base["pr_status"] == "Positive").astype(np.float32),
-            "her2_positive": (base["her2_status"] == "Positive").astype(np.float32),
             "tp53_mut": mutations["tp53"].to_numpy(),
             "pik3ca_mut": mutations["pik3ca"].to_numpy(),
             "pam50": base[PAM50_COL].astype(str).to_numpy(),
@@ -293,6 +289,7 @@ def make_survival_preprocessor(
     rna_columns=None,
     n_components=15,
     seed=0,
+    whiten_rna=False,
 ) -> ColumnTransformer:
     """Impute and scale the columns a survival script lists.
 
@@ -332,7 +329,7 @@ def make_survival_preprocessor(
         )
     if rna_columns:
         transformers.append(
-            ("rna", PCA(n_components=n_components, random_state=seed), list(rna_columns))
+            ("rna", PCA(n_components=n_components, random_state=seed, whiten=whiten_rna), list(rna_columns))
         )
     return ColumnTransformer(transformers)
 
@@ -375,6 +372,52 @@ def cross_validate_classifier(estimator, X, y, classes, n_folds, seed, model_nam
     return scores, oof
 
 
+def survival_folds(event, n_folds, seed):
+    """Use the same event-stratified splits for risk and time prediction."""
+    folds = StratifiedKFold(n_folds, shuffle=True, random_state=seed)
+    return folds.split(np.zeros(len(event)), event.astype(int))
+
+
+TIME_ERROR_HORIZON = 240.0
+
+
+def restricted_weights(train, held_out, horizon):
+    """Inverse probability of observing min(T, horizon), estimated on train."""
+    if train["time"].max() < horizon:
+        raise ValueError("The scoring horizon exceeds the training follow-up.")
+    time = held_out["time"]
+    known = held_out["event"] | (time >= horizon)
+    censoring = CensoringDistributionEstimator().fit(train)
+    # Use G(t-) since follow-up through t is sufficient, including a censor at t.
+    needed = np.minimum(time[known], horizon)
+    left = np.searchsorted(censoring.unique_time_, needed, side="left") - 1
+    g = np.ones(len(needed))
+    have_prior_time = left >= 0
+    g[have_prior_time] = censoring.prob_[left[have_prior_time]]
+    if not known.any() or np.any(g <= 0):
+        raise ValueError("Insufficient censoring support for the requested score.")
+    weights = np.zeros(len(held_out))
+    weights[known] = 1.0 / g
+    return weights
+
+
+def restricted_mae(time, months, weights, horizon=TIME_ERROR_HORIZON):
+    """Weighted absolute error after capping follow-up and predictions at the horizon."""
+    errors = np.abs(np.minimum(time, horizon) - np.minimum(months, horizon))
+    return np.average(errors, weights=weights)
+
+
+def observed_time_errors(y, months):
+    """Time errors for deaths with a known event time (conditional on observation)."""
+    event = y["event"]
+    observed, predicted = y["time"][event], months[event]
+    return {
+        "mae_observed_deaths_months": mean_absolute_error(observed, predicted),
+        "rmse_observed_deaths_months": root_mean_squared_error(observed, predicted),
+        "r2_observed_deaths": r2_score(observed, predicted),
+    }
+
+
 def cross_validate_survival(predict_risk, frame, event_col, n_folds, seed, model_name):
     """Stratified K-fold on the event indicator. ``predict_risk`` returns a risk score.
 
@@ -382,9 +425,8 @@ def cross_validate_survival(predict_risk, frame, event_col, n_folds, seed, model
     the concordance index on the held-out fold.
     """
     event = frame[event_col].astype(bool)
-    folds = StratifiedKFold(n_folds, shuffle=True, random_state=seed)
     rows = []
-    for fold, (train, test) in enumerate(folds.split(np.zeros(len(frame)), event.astype(int)), start=1):
+    for fold, (train, test) in enumerate(survival_folds(event, n_folds, seed), start=1):
         risk = predict_risk(frame.iloc[train], frame.iloc[test], event_col)
         held_out = frame.iloc[test]
         score = concordance_index_censored(
